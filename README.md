@@ -50,7 +50,7 @@ local_app\AVVIA_LOCALE.bat --mode itachi
 
 If [OBS Studio](https://obsproject.com/) is installed, the app automatically tries to open **OBS Virtual Camera**. The terminal shows the device name. Use `AVVIA_VIRTUAL.bat` to require a virtual camera. Select **OBS Virtual Camera** in the app that will receive the video. OBS's virtual camera must be stopped while this app is producing its output.
 
-To use the effect in an OBS scene, run `AVVIA_OBS.bat`, add a **Window Capture** source, select **Webcam - Anteprima**, and then start the virtual camera from OBS. Alternatively, use [Unity Capture](https://github.com/schellingb/UnityCapture) as a separate virtual video source:
+To use the effect in an OBS scene, run `AVVIA_OBS.bat`, add a **Window Capture** source, select **Webcam - Preview**, and then start the virtual camera from OBS. Alternatively, use [Unity Capture](https://github.com/schellingb/UnityCapture) as a separate virtual video source:
 
 ```powershell
 local_app\AVVIA_VIRTUAL.bat --virtual-backend unitycapture
@@ -81,7 +81,7 @@ From the Terminal you can pass the same options:
 Virtual camera on Mac: install [OBS Studio](https://obsproject.com/) 30 or later, click **Start Virtual
 Camera** once so macOS installs it, then stop it in OBS. The app then sends its video to **OBS Virtual
 Camera**. `AVVIA_VIRTUAL.command` requires it and `AVVIA_OBS.command` starts without it (for an OBS
-**Window Capture** of **Webcam - Anteprima**). Unity Capture exists only on Windows.
+**Window Capture** of **Webcam - Preview**). Unity Capture exists only on Windows.
 
 ## Controls
 
